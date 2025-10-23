@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-travel-agent"
+version = "0.1.0"
+description = "AI Travel Agent using CrewAI"
+authors = [{name = "AI Travel Agent Team"}]
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "crewai>=0.28.8",
+    "crewai-tools>=0.1.6",
+    "pydantic>=2.0.0",
+    "pyyaml>=6.0"
+]
+
+[project.scripts]
+travel-agent = "src.ai_travel_agent.main:run"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-dir]
+"" = "src"

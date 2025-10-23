@@ -1,0 +1,45 @@
+travel_planning_task:
+  description: |
+    Create a comprehensive travel plan for the following trip:
+    
+    🗺️ TRIP DETAILS:
+    - Origin: {origin}
+    - Destination: {destination}
+    - Travel Dates: {date_range}
+    - Duration: {duration}
+    - Travelers: {travelers}
+    - Budget: {budget}
+    - Interests: {interests}
+    
+    Your task is to:
+    1. Research the destination and create a detailed day-by-day itinerary
+    2. Recommend specific attractions, restaurants, and activities based on interests
+    3. Suggest accommodations that fit the budget and preferences
+    4. Include practical information (transportation, timing, costs)
+    5. Consider local customs, weather, and seasonal factors
+    6. Provide alternative options and backup plans
+    
+    Focus on creating a realistic, enjoyable, and memorable travel experience.
+  agent: travel_planner
+  expected_output: "A detailed travel itinerary with day-by-day plans, specific recommendations for attractions, restaurants, accommodations, and practical travel information."
+
+travel_reporting_task:
+  description: |
+    Create a comprehensive travel report based on the travel plan provided by the Travel Planner.
+    
+    The report should include:
+    1. Executive summary of the trip
+    2. Detailed itinerary with daily plans
+    3. Key attractions and activities
+    4. Dining recommendations
+    5. Accommodation suggestions
+    6. Practical travel tips and logistics
+    7. Budget breakdown and cost estimates
+    8. Cultural insights and local customs
+    9. Weather and packing recommendations
+    10. Emergency contacts and safety information
+    
+    Format the report in a clear, engaging, and professional manner that the travelers 
+    can easily follow and reference during their trip.
+  agent: travel_reporter
+  expected_output: "A comprehensive, well-structured travel report that summarizes the complete travel plan in an engaging and informative format."
